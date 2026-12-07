@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+}
+h2{
+    font-weight: bold;
+    font-size: 30px;
+}
+h2:hover{
+    color: rgb(122, 97, 66);
+    cursor: pointer;
+}
+.slider{
+    width:400px;
+    margin: 30px auto;
+}
+.slide{
+    width: 100%;
+    display: none;
+    border-radius: 10px;
+}
